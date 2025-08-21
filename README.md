@@ -1,0 +1,2 @@
+# goldpath
+gold
